@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jakuck — odkryj piękno Syberii!</title>
+  <style>
+    :root {
+      --bg:#f4f7fb;
+      --card:#ffffff;
+      --accent:#2b6cb0;
+      --text:#223; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      margin:0 }
+    header {
+      background:linear-gradient(90deg,var(--accent),#4aa3e0);
+      color:white;
+      padding:18px 20px }
+    .container {
+      max-width:1000px;
+      margin:20px auto;
+      padding:0 16px }
+    nav a {
+      color:white;
+      text-decoration:none;
+      margin-right:14px;
+      font-weight:600 }
+    .hero {
+      background:var(--card);
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.08) }
+    h1 {
+      margin:0 0 6px;
+      font-size:28px }
+    p.lead {
+      margin:0;
+      color:#445566 }
+    .grid {
+      display:flex;
+      flex-wrap:wrap;
+      gap:16px;
+      margin-top:18px }
+    .card {
+      background:var(--card);
+      padding:14px;
+      border-radius:8px;
+      flex:1 1 300px;
+      box-shadow:0 1px 4px rgba(0,0,0,0.06) }
+    footer {
+      color:#666;
+      font-size:14px;
+      text-align:center;
+      padding:14px 0;
+      margin-top:20px }
+    a.button {
+      display:inline-block;
+      padding:8px 12px;
+      border-radius:6px;
+      background:var(--accent);
+      color:white;
+      text-decoration:none }
+    .small {
+      font-size:13px;
+      color:#667 }
+    .facts-list {
+      list-style:none;
+      padding:0;margin:0 }
+    .facts-list li {
+      margin-bottom:12px }
+    @media(max-width:600px){h1{font-size:22px}.grid{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="facts.html">Ciekawostki</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Jakuck — egzotyczna przygoda na krańcu Syberii!</h1>
+      <p class="lead">Poznaj niezwykłe miasto na wiecznej zmarzlinie! Zobacz jak ludzie żyją w jednym z najzimniejszych miejsc świata, odkryj bogatą kulturę Jakucji i zachwyć się pięknem natury wokół rzeki Leny.</p>
+      <div class="grid">
+        <div class="card">
+          <h2>Dlaczego warto odwiedzić Jakuck?</h2>
+          <p class="small">To miasto, które łączy surową przyrodę z ciepłem ludzkich serc. Spacerując po ulicach Jakucka, poznasz tradycje rdzennych ludów Syberii, skosztujesz lokalnych potraw i zobaczysz, jak wygląda życie w ekstremalnych warunkach klimatycznych.</p>
+          <p><strong>Nie przegap:</strong> lodowych muzeów, festiwali zimowych i spektakularnych formacji Słupów Leńskich!</p>
+        </div>
+
+        <div class="card">
+          <h2>Jak dotrzeć do Jakucka?</h2>
+          <p class="small">Do miasta można dotrzeć samolotem z Moskwy, Nowosybirska lub Władywostoku. Lot trwa kilka godzin, a na miejscu czeka Cię przyjazna atmosfera i niesamowite wrażenia.</p>
+          <a class="button" href="facts.html">Poznaj ciekawostki →</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <div class="card">
+        <h2>Zanurz się w pięknie natury</h2>
+        <p class="small">Jakuck to nie tylko miasto – to brama do dziewiczej Syberii. Wybierz się na wycieczkę po rzece Lena, odwiedź Królestwo wiecznej zmarzliny i poczuj ducha północnej przygody!</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/%D0%9B%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D1%81%D1%82%D0%BE%D0%BB%D0%B1%D1%8B_2015_%28070%29.JPG" alt="Słupy Leńskie" style="width:48%;border-radius:6px">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Lena_River_%28near_Yakutsk%2C_Siberia%2C_Russia%29_8_%2820850776854%29.jpg" alt="Rzeka Lena niedaleko Jakucka" style="width:48%;border-radius:6px">
+        </div>
+        <p class="small" style="margin-top:10px">Te widoki zapierają dech w piersiach! Wybierz Jakuck – miejsce, które zostaje w pamięci na zawsze.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Odkryj Jakuck • Twoja przygoda zaczyna się tutaj!
+  </footer>
+</body>
+</html>
